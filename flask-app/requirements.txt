@@ -1,15 +1,16 @@
-Flask
-joblib
-pandas
-numpy
-requests
-Werkzeug
-Gunicorn
+# Pinned to what pip resolves for the production image (python:3.11-slim,
+# linux x86_64), so a new upstream release can't change the deployed backend
+# without a reviewed commit. Dependabot ("pip", /flask-app) proposes bumps.
+Flask==3.1.3
+Werkzeug==3.1.9
+flask-cors==6.0.5
+Flask-Login==0.6.3
+Flask-Limiter==4.1.1
+gunicorn==27.0.1
+joblib==1.6.0
+numpy==2.4.6
+pandas==3.1.2
+requests==2.34.2
+psycopg2-binary==2.9.13
 # Must match the version used to serialize rffinal.pkl.
 scikit-learn==1.8.0
-flask_cors
-flask_login
-flask_limiter
-psycopg2-binary
-
-

@@ -17,12 +17,13 @@ health checks) are unaffected, and so are unauthenticated endpoints.
 
 import os
 import re
+import secrets
 
 from flask import jsonify, request
 
-# Dev origins are always allowed; production frontends are appended from the
-# CORS_ORIGINS env var (comma-separated). This is the single source of truth
-# shared by the CORS configuration and the CSRF check.
+# Dev origins are allowed everywhere except production; production frontends
+# are appended from the CORS_ORIGINS env var (comma-separated). This is the
+# single source of truth shared by the CORS configuration and the CSRF check.
 _DEFAULT_DEV_ORIGINS = [
     "http://localhost:3000",   # Next.js dev
     "http://localhost:5173",   # Astro dev
@@ -31,8 +32,39 @@ _DEFAULT_DEV_ORIGINS = [
 ]
 
 
+def is_production() -> bool:
+    """True on a deployed backend.
+
+    APP_ENV=production is the explicit switch; Cloud Run (K_SERVICE) and
+    Render (RENDER) are also recognised so an existing deployment can't
+    silently run with development defaults.
+    """
+    return (
+        os.environ.get("APP_ENV", "").strip().lower() == "production"
+        or bool(os.environ.get("K_SERVICE"))
+        or bool(os.environ.get("RENDER"))
+    )
+
+
+def get_secret_key() -> str:
+    """The session-signing key.
+
+    Production must set SECRET_KEY: a per-process random fallback logs users
+    out on every restart and, with several gunicorn workers or Cloud Run
+    instances, makes a session valid on one worker and invalid on the next.
+    """
+    key = os.environ.get("SECRET_KEY", "").strip()
+    if key:
+        return key
+    if is_production():
+        raise RuntimeError("SECRET_KEY must be set in production")
+    return secrets.token_hex(32)
+
+
 def get_allowed_origins() -> list:
-    origins = list(_DEFAULT_DEV_ORIGINS)
+    # A localhost page must not be able to make credentialed requests to the
+    # production API (anyone can serve one), so dev origins stay dev-only.
+    origins = [] if is_production() else list(_DEFAULT_DEV_ORIGINS)
     extra = os.environ.get("CORS_ORIGINS", "")
     if extra:
         origins.extend(o.strip() for o in extra.split(",") if o.strip())
