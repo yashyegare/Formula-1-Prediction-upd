@@ -1,6 +1,5 @@
 import json
 import os
-import secrets
 import hmac
 import urllib.request
 
@@ -16,12 +15,12 @@ from predictions_api import predictions_bp
 from race_intelligence_api import race_intel_bp
 import live_refresh
 from extensions import limiter, register_limiter_error_handlers
-from security import get_allowed_origins, register_csrf_protection, register_security_headers
+from security import get_allowed_origins, get_secret_key, register_csrf_protection, register_security_headers
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
+app.secret_key = get_secret_key()
 
-# Render terminates TLS and proxies requests — trust one hop of X-Forwarded-*
+# Cloud Run / Render terminate TLS and proxy requests — trust one hop of X-Forwarded-*
 # so rate limits key on the real client IP, not the proxy's IP.
 app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
 
@@ -30,7 +29,7 @@ limiter.init_app(app)
 # JSON bodies for all 429 responses (default is HTML, which breaks the frontends)
 register_limiter_error_handlers(app)
 
-# Cross-origin session cookies (Vercel frontend → Render backend)
+# Cross-origin session cookies (Vercel frontend → hosted backend)
 app.config["SESSION_COOKIE_SAMESITE"] = "None"
 app.config["SESSION_COOKIE_SECURE"] = True
 app.config["REMEMBER_COOKIE_SAMESITE"] = "None"
@@ -440,6 +439,35 @@ _GP_LOOKUP = {name.lower(): name for name in GP_IDS}
 _DRIVER_LOOKUP = {name.lower(): name for name in DRIVER_IDS}
 
 
+MAX_GRID_POSITION = 40  # generous: modern grids are 20-26, historic ones larger
+
+
+def _parse_predict_request(data):
+    """Validate a /predictGrid body.
+
+    Returns ((name, round, qualifying_pos), None) or (None, error message).
+    qualifying_pos may arrive as a number or a numeric string (the Next.js
+    predictor sends String(quali)).
+    """
+    if not isinstance(data, dict):
+        return None, "Request body must be a JSON object"
+    name, round_name = data.get("name"), data.get("round")
+    if not isinstance(name, str) or not name.strip():
+        return None, "name is required"
+    if not isinstance(round_name, str) or not round_name.strip():
+        return None, "round is required"
+    raw_pos = data.get("qualifying_pos")
+    if isinstance(raw_pos, bool):
+        raw_pos = None
+    try:
+        qualifying_pos = int(str(raw_pos).strip())
+    except (TypeError, ValueError):
+        qualifying_pos = None
+    if qualifying_pos is None or not 1 <= qualifying_pos <= MAX_GRID_POSITION:
+        return None, f"qualifying_pos must be a whole number from 1 to {MAX_GRID_POSITION}"
+    return (name.strip(), round_name.strip(), qualifying_pos), None
+
+
 @app.route("/predictGrid", methods=["POST", "OPTIONS"])
 def predict_driver_position():
     # Browsers preflight the JSON POST (Content-Type is not form-urlencoded).
@@ -449,10 +477,11 @@ def predict_driver_position():
     # view body, which would 400 on the empty payload.
     if request.method == "OPTIONS":
         return "", 204
-    data = request.get_json(force=True)
-    driver_name_in = data["name"]
-    round_name_in = data["round"]
-    qualifying_pos = data["qualifying_pos"]
+    data = request.get_json(silent=True)
+    parsed, error = _parse_predict_request(data)
+    if error:
+        return jsonify({"error": error}), 400
+    driver_name_in, round_name_in, qualifying_pos = parsed
 
     driver_name = _DRIVER_LOOKUP.get(driver_name_in.lower())
     gp_name = _GP_LOOKUP.get(round_name_in.lower())
@@ -568,4 +597,6 @@ def admin_sync_season():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=8000)
+    # Local development only; production runs under gunicorn. The debugger
+    # executes arbitrary code, so it is opt-in rather than always on.
+    app.run(debug=os.environ.get("FLASK_DEBUG") == "1", port=8000)
