@@ -221,14 +221,14 @@ def _refresh_standings(conn, year: int) -> bool:
 def _rescore_season(year: int) -> int:
     """Re-score every stored prediction of the season against results —
     identical math and write path to the /api/me/prediction POST."""
-    from predictions_api import _score_prediction
+    from scoring import score_prediction
     n = 0
     for pred in get_all_predictions(year):
         try:
             grids = json.loads(pred["grids_json"]) if pred["grids_json"] else {}
         except (TypeError, ValueError):
             continue
-        scoring = _score_prediction(grids, year)
+        scoring = score_prediction(grids, year)
         update_leaderboard(
             pred["user_id"], year,
             scoring["accuracyScore"], scoring["racesScored"],
