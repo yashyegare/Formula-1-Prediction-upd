@@ -179,3 +179,30 @@ def start_background(logger) -> threading.Thread | None:
 def stop_background() -> None:
     """Signal the thread to exit (tests, graceful shutdown)."""
     _stop.set()
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Run one refresh and exit — for a scheduler instead of the web thread.
+
+    On Cloud Run the CPU is throttled between requests, so an in-process
+    thread can stall; a Cloud Run Job / Cloud Scheduler can instead run:
+
+        python live_refresh.py            # refresh if the snapshot is stale
+        python live_refresh.py --force    # refresh regardless
+
+    Prints the status as JSON; exits 1 if the refresh failed.
+    """
+    import argparse
+    import json
+
+    parser = argparse.ArgumentParser(description=main.__doc__.splitlines()[0])
+    parser.add_argument("--force", action="store_true",
+                        help="refresh even if the snapshot is still fresh")
+    args = parser.parse_args(argv)
+    status = maybe_refresh(force=args.force)
+    print(json.dumps(status))
+    return 1 if str(status.get("reason", "")).startswith("error") else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

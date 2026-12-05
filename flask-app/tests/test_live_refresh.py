@@ -189,3 +189,19 @@ def test_snapshot_output_is_served_json(workspace, monkeypatch):
         json.dumps({"schema_version": 1}), encoding="utf-8")
     assert json.loads(
         live_refresh.LIVE_PATH.read_text(encoding="utf-8"))["schema_version"] == 1
+
+
+class TestCommandLine:
+    """`python live_refresh.py` lets a scheduler run one refresh."""
+
+    def test_success_exits_zero_and_prints_status(self, workspace, monkeypatch, capsys):
+        monkeypatch.setattr(live_refresh, "_run", lambda cmd, timeout_s: "")
+        assert live_refresh.main(["--force"]) == 0
+        assert json.loads(capsys.readouterr().out)["refreshed"] is True
+
+    def test_failure_exits_nonzero(self, workspace, monkeypatch, capsys):
+        def boom(cmd, timeout_s):
+            raise RuntimeError("openf1 unreachable")
+        monkeypatch.setattr(live_refresh, "_run", boom)
+        assert live_refresh.main([]) == 1
+        assert json.loads(capsys.readouterr().out)["reason"].startswith("error:")

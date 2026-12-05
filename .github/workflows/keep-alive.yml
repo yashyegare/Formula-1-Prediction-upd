@@ -15,7 +15,7 @@ jobs:
     steps:
       - name: Ping backend health endpoint
         run: |
-          # A Render free-tier cold start routinely takes 60-90s, and this
+          # A cold start (Cloud Run scale-from-zero, formerly Render free tier) can take 60-90s, and this
           # ping is often the request that wakes the service. The old
           # --max-time 30 could never outlast the boot it triggered, so
           # every cold-night run "failed" while the service came up right

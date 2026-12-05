@@ -50,8 +50,13 @@ jobs:
           import sqlite3
           conn = sqlite3.connect("f1_data.db")
           years = [r[0] for r in conn.execute("SELECT year FROM seasons ORDER BY year")]
-          expected = list(range(1981, 2027))
-          assert years == expected, f"shipped DB seasons {years} != {expected}"
+          # Contiguous from 1981 through at least 2026 (the latest season the
+          # frontends serve). Open-ended so seeding a new season doesn't
+          # break CI until someone edits this guard.
+          assert years and years[0] == 1981 and years[-1] >= 2026, \
+              f"shipped DB seasons span {years[:1]}..{years[-1:]}, need 1981..>=2026"
+          assert years == list(range(1981, years[-1] + 1)), \
+              f"shipped DB has a gap in its seasons: {years}"
           results = conn.execute("SELECT COUNT(*) FROM results").fetchone()[0]
           assert results > 10000, f"shipped DB has only {results} result rows"
           conn.close()
