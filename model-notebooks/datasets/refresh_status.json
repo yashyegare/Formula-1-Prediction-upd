@@ -1,7 +1,7 @@
 {
-  "artifact_sha256": "157af9ac9c81681859e8f5eb3fc1841c6f7cdd98e14938f28959d14821033eaa",
-  "published_at": "2026-11-12T07:34:19.607263+00:00",
-  "replay_through_round": 20,
-  "results_through_round": 20,
+  "artifact_sha256": "23854b8d5af89c540316d86dfb2d576cc79c532c9d59f224a04ed01415c36a10",
+  "published_at": "2026-12-05T20:44:16.231381+00:00",
+  "replay_through_round": 22,
+  "results_through_round": 22,
   "season": 2026
 }

@@ -4,58 +4,58 @@
     "dim_constructor": 18,
     "dim_driver": 46,
     "dim_status": 54,
-    "fact_championship_snapshot": 5996,
-    "fact_lap": 212650,
-    "fact_pit_stop": 6778,
-    "fact_quali_entry": 3890,
+    "fact_championship_snapshot": 6068,
+    "fact_lap": 214774,
+    "fact_pit_stop": 6842,
+    "fact_quali_entry": 3934,
     "fact_race": 196,
-    "fact_race_entry": 3898,
-    "v_driver_race_evidence": 3790,
-    "v_race_entry_outcome": 3898,
-    "v_race_lap_evidence": 11588,
-    "v_race_sc_exposure": 193,
-    "v_running_position_gains": 3798
+    "fact_race_entry": 3942,
+    "v_driver_race_evidence": 3833,
+    "v_race_entry_outcome": 3942,
+    "v_race_lap_evidence": 11695,
+    "v_race_sc_exposure": 195,
+    "v_running_position_gains": 3841
   },
   "sources": {
     "circuits.csv": {
       "rows": 33,
-      "sha256": "258a3cb2f0a09d036541923e5b3dc833576a5946416bd0d6bb2eb0fd6b1c01bc"
+      "sha256": "1a98db78d173f1702111a1265e743211ff4b84521dcfe569bdac9758135b0119"
     },
     "constructor_standings.csv": {
-      "rows": 1950,
-      "sha256": "2e1cd28297388ffcf76a4c2e37f62c2e8f2c7fd96658b663d35d7b67f5ae9cce"
+      "rows": 1972,
+      "sha256": "ac426aec6e4bc8ea10a4b4c6852dd22fd7af4bea14033751e195f1117407e914"
     },
     "constructors.csv": {
       "rows": 18,
       "sha256": "f8f7197db749162af28f28e3eb46f806399bf8b6e0706a706491b726526756af"
     },
     "driver_standings.csv": {
-      "rows": 4046,
-      "sha256": "a963be504ca19eb552953b17e4d1e9d0c83cbbde8de2ab6abcb3f0def670b3bb"
+      "rows": 4096,
+      "sha256": "e78c29e9fd6508fad7b7346848ad16308fbf91b7e7a567f82ab9b71f396bc514"
     },
     "drivers.csv": {
       "rows": 46,
       "sha256": "bdbeb4a105c4a5a38dc80b97bc0b9f28b50026d59346d2bb3b15d3e458767ed9"
     },
     "lap_times_jolpica.csv": {
-      "rows": 212650,
-      "sha256": "a6e7ac20f0704ef5a933f3ae5ceecff4caa8b2a763fb208b2e81d0623bfa85d6"
+      "rows": 214774,
+      "sha256": "09bb4e41ebfb32b116182724c1b9cdd62d1e60412585bb7fca6b478bbf4c3f10"
     },
     "pit_stops_jolpica.csv": {
-      "rows": 6778,
-      "sha256": "15fb4be58582bf487d692cc2086ec41bcde7b91974949c2d661126b57165849f"
+      "rows": 6842,
+      "sha256": "06cb04ee0a8c608c991f4479e9cc443e9b0d6f85eb2b20636f63b8d374e2430a"
     },
     "qualifying.csv": {
-      "rows": 3890,
-      "sha256": "1786fef03212e386ba09430a53bee57b6fffb3f6b17ba257804ac267784ff689"
+      "rows": 3934,
+      "sha256": "94afcf68640fc492372b94624204ca26a80d1bbd7eae1687553110dbda76b785"
     },
     "races.csv": {
       "rows": 196,
       "sha256": "bc52c4029ad3a8bed0b27077efc5cd3451b5f3e099219463840164654c73ca45"
     },
     "results.csv": {
-      "rows": 3898,
-      "sha256": "64facf2c8815604c7032a636d4e163e57f5f579b5d46bc68bccd81ddb7af0dbe"
+      "rows": 3942,
+      "sha256": "971e4cffdbbd93b011ce06293018b84fb5297a1d3a7a57e5511bb3ca0813a4ca"
     }
   }
 }

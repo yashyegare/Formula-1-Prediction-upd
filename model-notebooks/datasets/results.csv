@@ -3897,3 +3897,47 @@ year,round,raceName,driverId,driverName,constructorId,constructorName,grid,posit
 2026,20,Brazilian Grand Prix,rafael_camara,Rafael Camara,haas,Haas F1 Team,11,20,20,0,69,Lapped
 2026,20,Brazilian Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,16,21,R,0,30,Retired
 2026,20,Brazilian Grand Prix,bottas,Valtteri Bottas,cadillac,Cadillac F1 Team,17,22,W,0,0,Did not start
+2026,21,Las Vegas Grand Prix,max_verstappen,Max Verstappen,red_bull,Red Bull,1,1,1,25,50,Finished
+2026,21,Las Vegas Grand Prix,norris,Lando Norris,mclaren,McLaren,3,2,2,18,50,Finished
+2026,21,Las Vegas Grand Prix,piastri,Oscar Piastri,mclaren,McLaren,17,3,3,15,50,Finished
+2026,21,Las Vegas Grand Prix,antonelli,Andrea Kimi Antonelli,mercedes,Mercedes,6,4,4,12,50,Finished
+2026,21,Las Vegas Grand Prix,gasly,Pierre Gasly,alpine,Alpine F1 Team,8,5,5,10,50,Finished
+2026,21,Las Vegas Grand Prix,colapinto,Franco Colapinto,alpine,Alpine F1 Team,9,6,6,8,50,Finished
+2026,21,Las Vegas Grand Prix,hamilton,Lewis Hamilton,ferrari,Ferrari,11,7,7,6,50,Finished
+2026,21,Las Vegas Grand Prix,sainz,Carlos Sainz,williams,Williams,20,8,8,4,50,Finished
+2026,21,Las Vegas Grand Prix,russell,George Russell,mercedes,Mercedes,2,9,9,2,50,Finished
+2026,21,Las Vegas Grand Prix,leclerc,Charles Leclerc,ferrari,Ferrari,10,10,10,1,50,Finished
+2026,21,Las Vegas Grand Prix,hulkenberg,Nico Hülkenberg,audi,Audi,12,11,11,0,50,Finished
+2026,21,Las Vegas Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,13,12,12,0,50,Finished
+2026,21,Las Vegas Grand Prix,bearman,Oliver Bearman,haas,Haas F1 Team,22,13,13,0,50,Finished
+2026,21,Las Vegas Grand Prix,lawson,Liam Lawson,rb,RB F1 Team,7,14,14,0,50,Finished
+2026,21,Las Vegas Grand Prix,hadjar,Isack Hadjar,red_bull,Red Bull,4,15,15,0,50,Finished
+2026,21,Las Vegas Grand Prix,rafael_camara,Rafael Camara,haas,Haas F1 Team,15,16,16,0,50,Finished
+2026,21,Las Vegas Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,21,17,17,0,50,Finished
+2026,21,Las Vegas Grand Prix,bottas,Valtteri Bottas,cadillac,Cadillac F1 Team,19,18,18,0,50,Finished
+2026,21,Las Vegas Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,18,19,19,0,49,Retired
+2026,21,Las Vegas Grand Prix,arvid_lindblad,Arvid Lindblad,rb,RB F1 Team,5,20,R,0,19,Retired
+2026,21,Las Vegas Grand Prix,perez,Sergio Pérez,cadillac,Cadillac F1 Team,16,21,R,0,17,Retired
+2026,21,Las Vegas Grand Prix,albon,Alexander Albon,williams,Williams,14,22,W,0,0,Did not start
+2026,22,Qatar Grand Prix,antonelli,Andrea Kimi Antonelli,mercedes,Mercedes,2,1,1,25,57,Finished
+2026,22,Qatar Grand Prix,russell,George Russell,mercedes,Mercedes,1,2,2,18,57,Finished
+2026,22,Qatar Grand Prix,piastri,Oscar Piastri,mclaren,McLaren,4,3,3,15,57,Finished
+2026,22,Qatar Grand Prix,max_verstappen,Max Verstappen,red_bull,Red Bull,6,4,4,12,57,Finished
+2026,22,Qatar Grand Prix,norris,Lando Norris,mclaren,McLaren,3,5,5,10,57,Finished
+2026,22,Qatar Grand Prix,hamilton,Lewis Hamilton,ferrari,Ferrari,9,6,6,8,57,Finished
+2026,22,Qatar Grand Prix,leclerc,Charles Leclerc,ferrari,Ferrari,7,7,7,6,57,Finished
+2026,22,Qatar Grand Prix,hadjar,Isack Hadjar,red_bull,Red Bull,5,8,8,4,57,Finished
+2026,22,Qatar Grand Prix,lawson,Liam Lawson,rb,RB F1 Team,10,9,9,2,56,Lapped
+2026,22,Qatar Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,13,10,10,1,56,Lapped
+2026,22,Qatar Grand Prix,bearman,Oliver Bearman,haas,Haas F1 Team,11,11,11,0,56,Lapped
+2026,22,Qatar Grand Prix,hulkenberg,Nico Hülkenberg,audi,Audi,15,12,12,0,56,Lapped
+2026,22,Qatar Grand Prix,colapinto,Franco Colapinto,alpine,Alpine F1 Team,14,13,13,0,56,Lapped
+2026,22,Qatar Grand Prix,gasly,Pierre Gasly,alpine,Alpine F1 Team,12,14,14,0,56,Lapped
+2026,22,Qatar Grand Prix,sainz,Carlos Sainz,williams,Williams,16,15,15,0,56,Lapped
+2026,22,Qatar Grand Prix,rafael_camara,Rafael Camara,haas,Haas F1 Team,18,16,16,0,56,Lapped
+2026,22,Qatar Grand Prix,albon,Alexander Albon,williams,Williams,17,17,17,0,55,Lapped
+2026,22,Qatar Grand Prix,perez,Sergio Pérez,cadillac,Cadillac F1 Team,22,18,18,0,55,Lapped
+2026,22,Qatar Grand Prix,bottas,Valtteri Bottas,cadillac,Cadillac F1 Team,21,19,19,0,54,Lapped
+2026,22,Qatar Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,19,20,R,0,34,Retired
+2026,22,Qatar Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,20,21,R,0,25,Retired
+2026,22,Qatar Grand Prix,arvid_lindblad,Arvid Lindblad,rb,RB F1 Team,8,22,R,0,12,Retired
