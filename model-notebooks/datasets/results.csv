@@ -3941,3 +3941,25 @@ year,round,raceName,driverId,driverName,constructorId,constructorName,grid,posit
 2026,22,Qatar Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,19,20,R,0,34,Retired
 2026,22,Qatar Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,20,21,R,0,25,Retired
 2026,22,Qatar Grand Prix,arvid_lindblad,Arvid Lindblad,rb,RB F1 Team,8,22,R,0,12,Retired
+2026,23,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,red_bull,Red Bull,4,1,1,25,58,Finished
+2026,23,Abu Dhabi Grand Prix,piastri,Oscar Piastri,mclaren,McLaren,5,2,2,18,58,Finished
+2026,23,Abu Dhabi Grand Prix,antonelli,Andrea Kimi Antonelli,mercedes,Mercedes,2,3,3,15,58,Finished
+2026,23,Abu Dhabi Grand Prix,norris,Lando Norris,mclaren,McLaren,7,4,4,12,58,Finished
+2026,23,Abu Dhabi Grand Prix,russell,George Russell,mercedes,Mercedes,3,5,5,10,58,Finished
+2026,23,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,ferrari,Ferrari,6,6,6,8,58,Finished
+2026,23,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,ferrari,Ferrari,8,7,7,6,58,Finished
+2026,23,Abu Dhabi Grand Prix,hadjar,Isack Hadjar,red_bull,Red Bull,1,8,8,4,58,Finished
+2026,23,Abu Dhabi Grand Prix,gasly,Pierre Gasly,alpine,Alpine F1 Team,11,9,9,2,58,Finished
+2026,23,Abu Dhabi Grand Prix,bearman,Oliver Bearman,haas,Haas F1 Team,14,10,10,1,58,Finished
+2026,23,Abu Dhabi Grand Prix,colapinto,Franco Colapinto,alpine,Alpine F1 Team,13,11,11,0,58,Finished
+2026,23,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,audi,Audi,12,12,12,0,58,Finished
+2026,23,Abu Dhabi Grand Prix,lawson,Liam Lawson,rb,RB F1 Team,10,13,13,0,58,Finished
+2026,23,Abu Dhabi Grand Prix,sainz,Carlos Sainz,williams,Williams,15,14,14,0,57,Lapped
+2026,23,Abu Dhabi Grand Prix,rafael_camara,Rafael Camara,haas,Haas F1 Team,18,15,15,0,57,Lapped
+2026,23,Abu Dhabi Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,19,16,16,0,57,Lapped
+2026,23,Abu Dhabi Grand Prix,albon,Alexander Albon,williams,Williams,17,17,17,0,57,Lapped
+2026,23,Abu Dhabi Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,20,18,18,0,57,Lapped
+2026,23,Abu Dhabi Grand Prix,perez,Sergio Pérez,cadillac,Cadillac F1 Team,22,19,19,0,56,Lapped
+2026,23,Abu Dhabi Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,16,20,R,0,36,Retired
+2026,23,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,cadillac,Cadillac F1 Team,21,21,R,0,23,Retired
+2026,23,Abu Dhabi Grand Prix,arvid_lindblad,Arvid Lindblad,rb,RB F1 Team,9,22,R,0,0,Retired

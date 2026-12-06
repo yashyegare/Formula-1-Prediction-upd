@@ -4,17 +4,17 @@
     "dim_constructor": 18,
     "dim_driver": 46,
     "dim_status": 54,
-    "fact_championship_snapshot": 6068,
-    "fact_lap": 214774,
-    "fact_pit_stop": 6842,
-    "fact_quali_entry": 3934,
+    "fact_championship_snapshot": 6104,
+    "fact_lap": 215928,
+    "fact_pit_stop": 6878,
+    "fact_quali_entry": 3956,
     "fact_race": 196,
-    "fact_race_entry": 3942,
-    "v_driver_race_evidence": 3833,
-    "v_race_entry_outcome": 3942,
-    "v_race_lap_evidence": 11695,
-    "v_race_sc_exposure": 195,
-    "v_running_position_gains": 3841
+    "fact_race_entry": 3964,
+    "v_driver_race_evidence": 3854,
+    "v_race_entry_outcome": 3964,
+    "v_race_lap_evidence": 11753,
+    "v_race_sc_exposure": 196,
+    "v_running_position_gains": 3862
   },
   "sources": {
     "circuits.csv": {
@@ -22,40 +22,40 @@
       "sha256": "1a98db78d173f1702111a1265e743211ff4b84521dcfe569bdac9758135b0119"
     },
     "constructor_standings.csv": {
-      "rows": 1972,
-      "sha256": "ac426aec6e4bc8ea10a4b4c6852dd22fd7af4bea14033751e195f1117407e914"
+      "rows": 1983,
+      "sha256": "0346bd9ee754041241ba438f8854872af2a58a53c6f7a0c0b205e63013c7c1ae"
     },
     "constructors.csv": {
       "rows": 18,
       "sha256": "f8f7197db749162af28f28e3eb46f806399bf8b6e0706a706491b726526756af"
     },
     "driver_standings.csv": {
-      "rows": 4096,
-      "sha256": "e78c29e9fd6508fad7b7346848ad16308fbf91b7e7a567f82ab9b71f396bc514"
+      "rows": 4121,
+      "sha256": "8621c33168134fc4e6a98477aec0bb765cf01488fe2966620e724af03f559eb2"
     },
     "drivers.csv": {
       "rows": 46,
       "sha256": "bdbeb4a105c4a5a38dc80b97bc0b9f28b50026d59346d2bb3b15d3e458767ed9"
     },
     "lap_times_jolpica.csv": {
-      "rows": 214774,
-      "sha256": "09bb4e41ebfb32b116182724c1b9cdd62d1e60412585bb7fca6b478bbf4c3f10"
+      "rows": 215928,
+      "sha256": "ae9d9324fcd69b0346269ff899f671f390c012363a6809d7884f44f441a64337"
     },
     "pit_stops_jolpica.csv": {
-      "rows": 6842,
-      "sha256": "06cb04ee0a8c608c991f4479e9cc443e9b0d6f85eb2b20636f63b8d374e2430a"
+      "rows": 6878,
+      "sha256": "5ffb5954e1a9146d7e12ee9d673959e50cce3967e946b373382dee4a8433294e"
     },
     "qualifying.csv": {
-      "rows": 3934,
-      "sha256": "94afcf68640fc492372b94624204ca26a80d1bbd7eae1687553110dbda76b785"
+      "rows": 3956,
+      "sha256": "7a9c5c5db61b2906de2f07f9cb45791017fa17d3e2e7a675f52c6e3b6d0e2f5b"
     },
     "races.csv": {
       "rows": 196,
       "sha256": "bc52c4029ad3a8bed0b27077efc5cd3451b5f3e099219463840164654c73ca45"
     },
     "results.csv": {
-      "rows": 3942,
-      "sha256": "971e4cffdbbd93b011ce06293018b84fb5297a1d3a7a57e5511bb3ca0813a4ca"
+      "rows": 3964,
+      "sha256": "4aa2d6368dd5b99a0cf312af0e5c779cda3c5fd1a66d041750d3813061ccb8d3"
     }
   }
 }
