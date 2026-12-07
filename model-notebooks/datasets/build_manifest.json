@@ -23,7 +23,7 @@
     },
     "constructor_standings.csv": {
       "rows": 1983,
-      "sha256": "0346bd9ee754041241ba438f8854872af2a58a53c6f7a0c0b205e63013c7c1ae"
+      "sha256": "52afe2ececea9a01db788bc184a2f392b8f931ec98bfeaede025cc243a891d2c"
     },
     "constructors.csv": {
       "rows": 18,
@@ -31,7 +31,7 @@
     },
     "driver_standings.csv": {
       "rows": 4121,
-      "sha256": "8621c33168134fc4e6a98477aec0bb765cf01488fe2966620e724af03f559eb2"
+      "sha256": "4459e8625933c943a11268f60c5527caa7650cf34ea39f739711b6a93eeb946b"
     },
     "drivers.csv": {
       "rows": 46,
@@ -55,7 +55,7 @@
     },
     "results.csv": {
       "rows": 3964,
-      "sha256": "4aa2d6368dd5b99a0cf312af0e5c779cda3c5fd1a66d041750d3813061ccb8d3"
+      "sha256": "8d40f3cdf7c43e42c7144b50f9bfa56c192ea2c8c0f0036f8217a4f9c1186411"
     }
   }
 }

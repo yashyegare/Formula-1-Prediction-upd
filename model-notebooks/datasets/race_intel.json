@@ -51,7 +51,7 @@
     "starting_grid": {
       "brier": 0.6126,
       "log_loss": 4.232,
-      "position_mae": 3.534
+      "position_mae": 3.53
     },
     "training_through_year": 2025
   },
@@ -10068,7 +10068,7 @@
           "surname": "Antonelli"
         },
         {
-          "actual_position": 5,
+          "actual_position": 4,
           "constructorId": "mercedes",
           "dnf_cause": null,
           "driverCode": "RUS",
@@ -10077,7 +10077,7 @@
           "expected_position": 6.04,
           "grid": 3,
           "is_dnf": false,
-          "observed_swing": -2,
+          "observed_swing": -1,
           "p_out": 0.151,
           "p_podium": 0.4855,
           "p_points": 0.3635,
@@ -10144,7 +10144,7 @@
           "surname": "Hamilton"
         },
         {
-          "actual_position": 4,
+          "actual_position": 5,
           "constructorId": "mclaren",
           "dnf_cause": null,
           "driverCode": "NOR",
@@ -10153,7 +10153,7 @@
           "expected_position": 8.28,
           "grid": 7,
           "is_dnf": false,
-          "observed_swing": 3,
+          "observed_swing": 2,
           "p_out": 0.2215,
           "p_podium": 0.164,
           "p_points": 0.6145,
