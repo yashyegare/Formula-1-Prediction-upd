@@ -3577,7 +3577,7 @@ year,round,raceName,driverId,driverName,constructorId,constructorName,grid,posit
 2026,6,Monaco Grand Prix,albon,Alexander Albon,williams,Williams,11,8,8,4,78,Finished
 2026,6,Monaco Grand Prix,ocon,Esteban Ocon,haas,Haas F1 Team,17,9,9,2,78,Finished
 2026,6,Monaco Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,21,10,10,1,78,Finished
-2026,6,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,16,11,11,0,78,Finished
+2026,6,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,23,11,11,0,78,Finished
 2026,6,Monaco Grand Prix,russell,George Russell,mercedes,Mercedes,6,12,12,0,78,Finished
 2026,6,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,audi,Audi,13,13,13,0,78,Finished
 2026,6,Monaco Grand Prix,colapinto,Franco Colapinto,alpine,Alpine F1 Team,14,14,14,0,78,Finished
@@ -3650,7 +3650,7 @@ year,round,raceName,driverId,driverName,constructorId,constructorName,grid,posit
 2026,9,British Grand Prix,antonelli,Andrea Kimi Antonelli,mercedes,Mercedes,1,15,15,0,52,Finished
 2026,9,British Grand Prix,bottas,Valtteri Bottas,cadillac,Cadillac F1 Team,18,16,16,0,52,Finished
 2026,9,British Grand Prix,sainz,Carlos Sainz,williams,Williams,14,17,17,0,51,Lapped
-2026,9,British Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,21,18,18,0,51,Lapped
+2026,9,British Grand Prix,alonso,Fernando Alonso,aston_martin,Aston Martin,23,18,18,0,51,Lapped
 2026,9,British Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,22,19,19,0,51,Lapped
 2026,9,British Grand Prix,max_verstappen,Max Verstappen,red_bull,Red Bull,7,20,20,0,46,Retired
 2026,9,British Grand Prix,albon,Alexander Albon,williams,Williams,16,21,R,0,43,Retired
@@ -3910,7 +3910,7 @@ year,round,raceName,driverId,driverName,constructorId,constructorName,grid,posit
 2026,21,Las Vegas Grand Prix,hulkenberg,Nico Hülkenberg,audi,Audi,12,11,11,0,50,Finished
 2026,21,Las Vegas Grand Prix,bortoleto,Gabriel Bortoleto,audi,Audi,13,12,12,0,50,Finished
 2026,21,Las Vegas Grand Prix,bearman,Oliver Bearman,haas,Haas F1 Team,22,13,13,0,50,Finished
-2026,21,Las Vegas Grand Prix,lawson,Liam Lawson,rb,RB F1 Team,7,14,14,0,50,Finished
+2026,21,Las Vegas Grand Prix,lawson,Liam Lawson,rb,RB F1 Team,23,14,14,0,50,Finished
 2026,21,Las Vegas Grand Prix,hadjar,Isack Hadjar,red_bull,Red Bull,4,15,15,0,50,Finished
 2026,21,Las Vegas Grand Prix,rafael_camara,Rafael Camara,haas,Haas F1 Team,15,16,16,0,50,Finished
 2026,21,Las Vegas Grand Prix,stroll,Lance Stroll,aston_martin,Aston Martin,21,17,17,0,50,Finished
